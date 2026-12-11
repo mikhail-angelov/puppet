@@ -1,0 +1,14 @@
+services:
+  puppet:
+    build: .
+    restart: unless-stopped
+    environment:
+      PUPPET_TOKEN: ${PUPPET_TOKEN:?Set PUPPET_TOKEN to the registration key}
+    volumes:
+      - ./tunnels:/tunnels:ro
+      - registrations:/data
+    ports:
+      - "127.0.0.1:${PUPPET_PORT:-8080}:8080"
+
+volumes:
+  registrations:

@@ -1,0 +1,4 @@
+.DS_Store
+/.env
+/tunnels/
+/docker-compose.redoproxy.yml
