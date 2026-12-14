@@ -1,6 +1,6 @@
 services:
   puppet:
-    build: .
+    image: ghcr.io/mikhail-angelov/puppet:v0.1.0
     restart: unless-stopped
     environment:
       PUPPET_TOKEN: ${PUPPET_TOKEN:?Set PUPPET_TOKEN to the registration key}

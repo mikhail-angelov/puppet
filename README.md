@@ -12,7 +12,7 @@ make install
 make deploy
 ```
 
-`make install` creates the `tunnels` directory and generates a random `PUPPET_TOKEN` in `.env` if that file does not exist. `make deploy` runs setup, then builds and starts the container.
+`make install` creates the `tunnels` directory and generates a random `PUPPET_TOKEN` in `.env` if that file does not exist. `make deploy` runs setup, then starts the container from the published GitHub Container Registry image.
 
 By default, Puppet is available at `http://127.0.0.1:8080` on the server. Set `PUPPET_PORT` in `.env` to change the host port. For public HTTPS, configure your domain and point your reverse proxy at this address. If your proxy runs in Docker, connect it to the Compose project's network and use `http://puppet:8080` as the upstream.
 

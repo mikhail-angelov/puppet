@@ -9,4 +9,4 @@ install:
 	fi
 
 deploy: install
-	docker compose up -d --build
+	docker compose up -d
